@@ -3,8 +3,7 @@
 - 📄[아이디 참조와 객체 참조](https://www.notion.so/backend-devcourse/bf95e1dd8451495695ffced79ba1ba2b?v=e8a320c4c7894719a260d54a06c4580f&p=7c8d052ef0514eb3a495d92525fa3b30&pm=s)
 - 📄[우리 팀의 활용한 Redis](https://www.notion.so/backend-devcourse/bf95e1dd8451495695ffced79ba1ba2b?v=e8a320c4c7894719a260d54a06c4580f&p=4fc0ec3940444982b347d3bf7850d974&pm=s)
 - 📄[모듈 분리해보기](https://www.notion.so/backend-devcourse/bf95e1dd8451495695ffced79ba1ba2b?v=e8a320c4c7894719a260d54a06c4580f&p=9e537b15c8df4cf78fd9947ceb5309f7&pm=s)
-- 📄[Redis 개요](https://www.notion.so/backend-devcourse/bf95e1dd8451495695ffced79ba1ba2b?
-v=e8a320c4c7894719a260d54a06c4580f&p=cd86935885d04ea8b53a33186cd23b1a&pm=s)
+- 📄[Redis 개요](https://www.notion.so/backend-devcourse/bf95e1dd8451495695ffced79ba1ba2b?v=e8a320c4c7894719a260d54a06c4580f&p=cd86935885d04ea8b53a33186cd23b1a&pm=s)
 - 📄[Redis 자료구조](https://www.notion.so/backend-devcourse/bf95e1dd8451495695ffced79ba1ba2b?v=e8a320c4c7894719a260d54a06c4580f&p=df6ab71a122d4aa2bef43fc58b326bbd&pm=s)
 - 📄[Redis 특수 명령어](https://www.notion.so/backend-devcourse/bf95e1dd8451495695ffced79ba1ba2b?v=e8a320c4c7894719a260d54a06c4580f&p=5374f263f9f343448f021375a548a92f&pm=s)
 - 📄[Redis 활용](https://www.notion.so/backend-devcourse/bf95e1dd8451495695ffced79ba1ba2b?v=e8a320c4c7894719a260d54a06c4580f&p=daa1d49cb80345a88f7320e38a79d5dd&pm=s)
