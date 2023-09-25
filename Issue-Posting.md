@@ -34,3 +34,5 @@
 
 - 📄[지역 테이블 분리](https://www.notion.so/backend-devcourse/bf95e1dd8451495695ffced79ba1ba2b?v=e8a320c4c7894719a260d54a06c4580f&p=3f3a3b44d61143ba97ebc04874ee06f8&pm=s)
 
+- 📄[캐시 서버에 락 구현하기](https://www.notion.so/backend-devcourse/bf95e1dd8451495695ffced79ba1ba2b?v=e8a320c4c7894719a260d54a06c4580f&p=3c3751b809ca4eb5986947f6ccf6363d&pm=s)
+
