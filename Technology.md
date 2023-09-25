@@ -33,7 +33,7 @@
 - Spring Actuator와 Prometheus를 이용한 데이터 수집 
 - Grafana와 Grafana Alert을 이용한 데이터 시각화와 알림
 
-### 🚀 S3, CodeDeploy, RDS, EC2, Nginx
+### 🚀 S3, CodeDeploy, RDS, EC2
 - RDS를 이용해 데이터베이스를 안정적으로 운영하며, EC2 인스턴스에서 애플리케이션 서버를 호스팅
 - S3를 이용해 jar 파일 CodeDeploy에 전달 및 CodeDeploy를 통한 배포 
 
